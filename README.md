@@ -12,6 +12,6 @@ HTML
 CSS (Flexbox)
 
 ## Group members
-Nouman Ibraheem (26F-575)
+Nouman Ibraheem (26F-0575)
 Ashraf Akram    ( )
 Ahmad Raza      ( 26F-0563)
